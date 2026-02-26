@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Inédita Peluquería - Tu estilo, nuestra ciencia</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Lato:wght@300;400;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: "#D4AF37", // Gold color based on the images
+              "background-light": "#F5F5F5",
+              "background-dark": "#0a0a0a",
+              "surface-light": "#FFFFFF",
+              "surface-dark": "#121212",
+              "text-light": "#1A1A1A",
+              "text-dark": "#E5E5E5",
+              "whatsapp-green": "#25D366", // Official WhatsApp green
+              "whatsapp-dark": "#128C7E",
+            },
+            fontFamily: {
+              display: ["Cinzel", "serif"],
+              body: ["Lato", "sans-serif"],
+            },
+            borderRadius: {
+              DEFAULT: "0.25rem",
+            },
+          },
+        },
+      };
+    </script>
+<style>::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-body transition-colors duration-300">
+<nav class="fixed w-full z-50 bg-surface-light/95 dark:bg-black/95 backdrop-blur-sm border-b border-primary/20 shadow-lg">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-20">
+<div class="flex-shrink-0 flex items-center">
+<a class="flex flex-col items-center justify-center" href="#">
+<span class="font-display text-3xl tracking-widest text-black dark:text-white font-bold">INEDITA</span>
+<span class="text-[0.6rem] tracking-[0.3em] uppercase text-primary mt-[-4px]">Peluqueria</span>
+</a>
+</div>
+<div class="hidden md:flex space-x-8 items-center">
+<a class="text-primary font-bold transition-colors text-sm uppercase tracking-wider border-b-2 border-primary pb-1" href="#hero">Inicio</a>
+<a class="text-text-light dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm uppercase tracking-wider" href="#services">Servicios</a>
+<a class="text-text-light dark:text-gray-300 hover:text-primary dark:hover:text-primary transition-colors text-sm uppercase tracking-wider" href="#location">Ubicación</a>
+</div>
+<div class="md:hidden flex items-center">
+<button class="text-gray-500 hover:text-primary focus:outline-none">
+<span class="material-icons">menu</span>
+</button>
+</div>
+</div>
+</div>
+</nav>
+<section class="relative h-screen min-h-[600px] flex items-center justify-center overflow-hidden" id="hero">
+<div class="absolute inset-0 z-0">
+<img alt="Sophisticated hair transformation model" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8F8AdlYRD8rC54EpSXYJdJLZsdokP6EkBT5yS8gQCoww1wtoJ9pAOGHgq_xl52WABVj5Fpyxtwqk9Yt_2UgFTzeb1GWXONChIPw6dgQ_odlg70jhkenPAyIDlbbFVIlmpwu0z_IlWnqMCE6SPVFmY-n9ZtKkqMm6IP11nCnmOmOH1FT2z4yJqksjI9Z3UtomXaCkBpEVUVLvvOnjWOtK7aopbZW-Bh-8G0Eoo_HVvY1Sj8sXu4r-FUvMkMcdb3jHyVN-wtOvHN4Y"/>
+<div class="absolute inset-0 bg-black/60 dark:bg-black/70"></div>
+</div>
+<div class="relative z-10 text-center px-4 max-w-5xl mx-auto animate-fade-in-up">
+<h1 class="font-display text-5xl md:text-7xl lg:text-8xl font-bold text-white mb-4 tracking-wider leading-tight">
+      Inédita Peluquería
+    </h1>
+<p class="font-display text-xl md:text-3xl text-primary font-light italic tracking-widest mb-10">
+      Tu estilo, nuestra ciencia
+    </p>
+<div class="flex flex-col sm:flex-row justify-center gap-6 mt-8">
+<a class="bg-primary hover:bg-white text-black hover:text-primary border border-primary font-bold py-4 px-10 uppercase tracking-[0.15em] transition-all transform hover:-translate-y-1 shadow-[0_4px_14px_0_rgba(212,175,55,0.39)] text-sm" href="https://wa.me/541163074535?text=Hola%20In%C3%A9dita%20Peluquer%C3%ADa%2C%20me%20gustar%C3%ADa%20reservar%20un%20turno%20para%20%5Bespecificar%20servicio%5D" target="_blank">
+        Reservar Turno
+      </a>
+<a class="bg-transparent hover:bg-white/10 text-white border border-white hover:border-primary hover:text-primary font-bold py-4 px-10 uppercase tracking-[0.15em] transition-all transform hover:-translate-y-1 text-sm" href="#services">
+        Ver Servicios
+      </a>
+</div>
+</div>
+<div class="absolute bottom-8 left-0 right-0 text-center animate-bounce">
+<a class="text-white hover:text-primary transition-colors" href="#services">
+<span class="material-icons text-4xl">keyboard_arrow_down</span>
+</a>
+</div>
+</section>
+<header class="relative pt-20 pb-16 lg:pt-32 lg:pb-20 overflow-hidden" id="services">
+<div class="absolute inset-0 z-0">
+<img alt="Luxury gold abstract texture" class="w-full h-full object-cover opacity-10 dark:opacity-20" src="https://lh3.googleusercontent.com/aida-public/AB6AXuASRRgoVy0GgXZfU2ESHSNIC932xYoV-LlTP1uWopTlUE0TM28tifUb97xPeIbjorLmuplV1Jehc6phMn7KfsklBqYzoYTQ0ksdcKneeFmHYyEhaLesn5gKBOY4BePDaxXJ7IZxWsEnwFnkqDFx_veHTR0bdjPqeXJ3_E440-AX2Rvh1n-QK7xeGWtIprL4mEtzXZnk7fuYmdIqL_78SH-Bo6J8a0GdTgYUyS0HMEmEEOr4NNXVGxhir6LrgKGIjUKf9bSlIvGdxeI"/>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-background-light/80 to-background-light dark:via-background-dark/80 dark:to-background-dark"></div>
+</div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<span class="block text-primary text-sm font-bold tracking-[0.2em] uppercase mb-4 animate-fade-in-up">Experiencia de Lujo</span>
+<h2 class="text-3xl md:text-5xl font-display font-bold text-gray-900 dark:text-white mb-6">
+                Nuestros <span class="text-primary italic">Servicios Exclusivos</span>
+</h2>
+<p class="max-w-2xl mx-auto text-lg text-gray-600 dark:text-gray-300 font-light leading-relaxed">
+                Descubrí la perfección en cada detalle. Desde colorimetría avanzada hasta tratamientos de recuperación capilar, diseñados para realzar tu belleza natural.
+            </p>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-24 space-y-24">
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1 space-y-6">
+<div class="flex items-center space-x-4 mb-4">
+<span class="h-px w-12 bg-primary"></span>
+<span class="text-primary uppercase tracking-widest text-sm font-bold">Especialidad</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-display font-bold text-gray-900 dark:text-white">Colorimetría Avanzada</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                    Transformamos tu cabello con técnicas de vanguardia. Somos expertos en Balayage, Babylights y correcciones de color complejas. Utilizamos productos premium que protegen la fibra capilar durante el proceso, garantizando un color vibrante, duradero y lleno de vida.
+                </p>
+<ul class="space-y-3 pt-4">
+<li class="flex items-start">
+<span class="material-icons text-primary mr-3 text-sm mt-1">star</span>
+<span class="text-gray-700 dark:text-gray-300">Balayage personalizado según tu tono de piel.</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons text-primary mr-3 text-sm mt-1">star</span>
+<span class="text-gray-700 dark:text-gray-300">Iluminaciones sutiles y naturales (Babylights).</span>
+</li>
+<li class="flex items-start">
+<span class="material-icons text-primary mr-3 text-sm mt-1">star</span>
+<span class="text-gray-700 dark:text-gray-300">Rubios perfectos sin dañar la estructura.</span>
+</li>
+</ul>
+<div class="pt-6">
+<a class="inline-flex items-center text-primary border-b border-primary hover:text-yellow-600 transition-colors pb-1 uppercase text-xs font-bold tracking-widest" href="https://wa.me/541163074535?text=Hola%20In%C3%A9dita%20Peluquer%C3%ADa%2C%20me%20gustar%C3%ADa%20reservar%20un%20turno%20para%20%5Bespecificar%20servicio%5D" target="_blank">
+                        Consultar por Color
+                        <span class="material-icons text-sm ml-2">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="order-1 lg:order-2 relative group">
+<div class="absolute -inset-2 bg-gradient-to-r from-primary to-yellow-600 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000 group-hover:duration-200"></div>
+<div class="relative grid grid-cols-2 gap-4">
+<img alt="Woman with perfect balayage hair" class="rounded-lg shadow-xl w-full h-64 object-cover transform translate-y-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn3EVFITmXwQX-Co58kgeyKFZdG5F_MBiNgjj-yQsvSHE9iE3fyCw9VuwDVK21LvaLpyp31bqarfZj7ZKKTlTw3FNY3xLlv082vwgSvmVcPqCRiMQO0uQ28aRwgBKLo_o1gcKvQQt48fCvdWx4LIOgUERUmbNrsLWiL8CKbJ5F-HGEZYesvGq_PgriizPLuwLoId4VWZpXcHia1i0aS5OjYLxE7qpgCJTm9cirLlq4pzowUGNqhjYbaIEyVyZG7KLlMJL0lJPLbYk"/>
+<img alt="Close up of hair coloring process" class="rounded-lg shadow-xl w-full h-64 object-cover transform -translate-y-4" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDSxFI9oaBumCoiPckimVJxfr3Z4MFUm6mZoEKXz80bhKudWMH7rnKHXFdBufSwXMnm0P9NDfenwxtPeAgnFAgDtqU-UfiCNWDzijhQEi8XOMd-Gnpd4dqZWlKq9tMHQe3cZph8FlddURFogmHc7qOQ_k0X1yHIsBi3c3W47PLZqzNWBWdzUOT8k98d2IVJsOsaWMc_lxwh6IsnqqHGT6Og_W9Fqm8aAeK6lgqZu1TgkexhPZ5z67sKE5myH9HnXeO6v_8lTlVfYIg"/>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center bg-surface-light dark:bg-surface-dark p-8 md:p-12 rounded-2xl shadow-sm border border-gray-100 dark:border-gray-800" id="health">
+<div class="relative order-1">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-primary opacity-50"></div>
+<div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-primary opacity-50"></div>
+<img alt="Scientific hair treatment application" class="rounded-lg shadow-2xl w-full h-[400px] object-cover filter brightness-90 contrast-110" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBkew3Qef1nKIHiKTfpu5no61TTlcVKrvFu1pWByEWJJzR8TCinylH68_wcOXPnjdXtgJeFpxmf81YWa-Y349anV_hiNFB3unD6A3ihm-Et8Qbz90lP4OY_Ev-2zK7ZA2fxMEf3cGk7w3D7deOG_cWoIpxn_OgTM7sBV3n7jEMfE_Q9lEceoQqBxK__Lvp4HikVABXb22NWGyxU_T67P_mzs5zRKdTbhVqF4GvWuxiqrVJzZX6dDCq3yrZem1_rNkMZ_TerVl2lh-4"/>
+</div>
+<div class="order-2 space-y-6">
+<div class="flex items-center space-x-4 mb-4">
+<span class="h-px w-12 bg-primary"></span>
+<span class="text-primary uppercase tracking-widest text-sm font-bold">Ciencia &amp; Salud</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-display font-bold text-gray-900 dark:text-white">Salud Capilar</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                    La belleza comienza con la salud. Nuestros rituales de recuperación capilar combinan ciencia y lujo. Ofrecemos tratamientos de hidratación profunda, reconstrucción molecular y nutrición intensa para devolverle a tu cabello su brillo y fuerza natural.
+                </p>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-6">
+<div class="bg-background-light dark:bg-background-dark p-4 rounded border-l-4 border-primary">
+<h4 class="font-bold text-gray-900 dark:text-white mb-1">Botox Capilar</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400">Rejuvenecimiento instantáneo de la fibra.</p>
+</div>
+<div class="bg-background-light dark:bg-background-dark p-4 rounded border-l-4 border-primary">
+<h4 class="font-bold text-gray-900 dark:text-white mb-1">Cauterización</h4>
+<p class="text-xs text-gray-500 dark:text-gray-400">Sellado de cutícula para brillo espejo.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+<div class="order-2 lg:order-1 space-y-6">
+<div class="flex items-center space-x-4 mb-4">
+<span class="h-px w-12 bg-primary"></span>
+<span class="text-primary uppercase tracking-widest text-sm font-bold">Tendencia</span>
+</div>
+<h2 class="text-3xl md:text-4xl font-display font-bold text-gray-900 dark:text-white">Corte y Estilo</h2>
+<p class="text-gray-600 dark:text-gray-400 leading-relaxed">
+                    Un buen corte define tu personalidad. Nuestros estilistas estudian tu fisonomía, textura de cabello y estilo de vida para diseñar un look único para vos. Desde cortes clásicos atemporales hasta las últimas tendencias de pasarela.
+                </p>
+<div class="flex flex-wrap gap-3 pt-2">
+<span class="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full text-sm">Bob &amp; Lob</span>
+<span class="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full text-sm">Capas Largas</span>
+<span class="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full text-sm">Pixie</span>
+<span class="px-4 py-2 bg-gray-100 dark:bg-gray-800 text-gray-700 dark:text-gray-300 rounded-full text-sm">Flequillos</span>
+</div>
+<div class="pt-6">
+<a class="inline-flex items-center text-primary border-b border-primary hover:text-yellow-600 transition-colors pb-1 uppercase text-xs font-bold tracking-widest" href="https://wa.me/541163074535?text=Hola%20In%C3%A9dita%20Peluquer%C3%ADa%2C%20me%20gustar%C3%ADa%20reservar%20un%20turno%20para%20%5Bespecificar%20servicio%5D" target="_blank">
+                        Reservar Corte
+                        <span class="material-icons text-sm ml-2">content_cut</span>
+</a>
+</div>
+</div>
+<div class="order-1 lg:order-2">
+<div class="relative overflow-hidden rounded-lg shadow-2xl">
+<img alt="High fashion haircut model" class="w-full h-[500px] object-cover hover:scale-105 transition duration-700 ease-in-out" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8F8AdlYRD8rC54EpSXYJdJLZsdokP6EkBT5yS8gQCoww1wtoJ9pAOGHgq_xl52WABVj5Fpyxtwqk9Yt_2UgFTzeb1GWXONChIPw6dgQ_odlg70jhkenPAyIDlbbFVIlmpwu0z_IlWnqMCE6SPVFmY-n9ZtKkqMm6IP11nCnmOmOH1FT2z4yJqksjI9Z3UtomXaCkBpEVUVLvvOnjWOtK7aopbZW-Bh-8G0Eoo_HVvY1Sj8sXu4r-FUvMkMcdb3jHyVN-wtOvHN4Y"/>
+<div class="absolute bottom-0 left-0 right-0 bg-gradient-to-t from-black/80 to-transparent p-6">
+<p class="text-white font-display text-xl italic">"El estilo es una forma de decir quién sos sin tener que hablar."</p>
+</div>
+</div>
+</div>
+</section>
+</main>
+<section class="bg-zinc-100 dark:bg-zinc-900 py-16 border-t border-gray-200 dark:border-gray-800" id="location">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+<div class="space-y-8">
+<div>
+<h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-2">UBICACIÓN</h3>
+<p class="text-primary font-bold uppercase tracking-wide mb-1">Vila Terra Center</p>
+<p class="text-gray-600 dark:text-gray-400">Boulevar de Todos los Santos 100, Local 12</p>
+<p class="text-gray-600 dark:text-gray-400">Dique Luján - Tigre, BS. AS.</p>
+</div>
+<div>
+<h3 class="font-display text-2xl font-bold text-gray-900 dark:text-white mb-2">HORARIOS</h3>
+<div class="bg-white dark:bg-black p-6 border border-primary/30 rounded shadow-lg">
+<div class="flex justify-between items-center border-b border-gray-200 dark:border-gray-800 pb-3 mb-3">
+<span class="font-bold text-gray-800 dark:text-gray-200">Martes</span>
+<span class="text-primary font-bold">08:00 - 18:00 Hs</span>
+</div>
+<div class="flex justify-between items-center border-b border-gray-200 dark:border-gray-800 pb-3 mb-3">
+<span class="font-bold text-gray-800 dark:text-gray-200">Jueves - Sábado</span>
+<span class="text-primary font-bold">09:00 - 19:00 Hs</span>
+</div>
+<div class="pt-1 text-center">
+<span class="text-xs text-red-500 uppercase font-bold tracking-widest">Lunes y Miércoles Cerrado</span>
+</div>
+</div>
+</div>
+<div>
+<a class="flex items-center space-x-3 text-xl font-bold text-gray-800 dark:text-white hover:text-primary transition-colors" href="tel:1163074535">
+<span class="material-icons text-primary">phone</span>
+<span>11 6307-4535</span>
+</a>
+</div>
+</div>
+<div class="relative h-full min-h-[300px] rounded-lg overflow-hidden border-2 border-primary/20 shadow-xl group">
+<div class="absolute inset-0 bg-zinc-200 dark:bg-zinc-800">
+<img alt="Map location texture abstract" class="w-full h-full object-cover opacity-50 grayscale group-hover:grayscale-0 transition duration-500" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyOIBX6t64m-wfDLcx8EqFfxbEOccTdcio7ylilxIkPHWbggwgjjPVL8KbQFw69CcC7bF9KcDdtEXl3MlqTRZDQOcrOH2Qgxq1x8KpeloIB0kjnnrlEKxHZcMy58OmqSMoK1_YsmaGkUFSry8KkHSxiB9OGzTakHFUS5UyqwY6uk9IcbH6FuYEiPp91h2_vC0mxfbCOwhVANIho4k-0uweYQQB7uaOLQwr4qQsWgpeGrhnKMEllCXy4YDoXS-L-H6EQyxu1VNJB-A"/>
+</div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="bg-surface-light/90 dark:bg-black/80 backdrop-blur px-6 py-4 rounded-lg shadow-lg text-center transform group-hover:scale-105 transition duration-300">
+<span class="material-icons text-primary text-4xl mb-2">location_on</span>
+<p class="font-bold text-gray-900 dark:text-white">Ver en Google Maps</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<a class="fixed bottom-6 right-6 z-50 flex items-center justify-center w-16 h-16 rounded-full bg-whatsapp-green hover:bg-whatsapp-dark shadow-2xl transition-all transform hover:scale-110" href="https://wa.me/541163074535?text=Hola%20In%C3%A9dita%20Peluquer%C3%ADa%2C%20me%20gustar%C3%ADa%20reservar%20un%20turno%20para%20%5Bespecificar%20servicio%5D" target="_blank" title="Contactar por WhatsApp">
+<svg class="w-8 h-8 text-white fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+<path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.711 2.598 2.654-.698c.991.564 2.126.879 3.321.88h.005c3.181 0 5.768-2.587 5.768-5.766-.001-3.18-2.587-5.767-5.768-5.767zm6.768 5.767c0 1.838-.729 3.51-1.921 4.755-1.258 1.314-2.973 2.038-4.847 2.038-.002 0-.005 0-.007 0-1.042-.001-2.062-.27-2.96-.78l-3.355.881.895-3.272c-.596-.949-.914-2.038-.915-3.167 0-3.349 2.723-6.072 6.07-6.072 1.621 0 3.143.632 4.288 1.777 1.144 1.146 1.774 2.668 1.774 4.288zm-3.032 2.285c-.149-.074-.88-.435-1.017-.485-.136-.049-.235-.074-.334.075-.099.148-.384.484-.471.583-.086.099-.173.111-.322.037-.149-.075-.628-.231-1.196-.738-.444-.396-.744-.885-.831-1.034-.087-.148-.009-.228.065-.302.067-.066.149-.174.223-.26.075-.087.099-.149.149-.248.049-.099.025-.186-.013-.26-.037-.074-.334-.805-.458-1.103-.121-.291-.244-.251-.334-.256-.087-.004-.186-.004-.285-.004-.099 0-.26.037-.396.186-.136.149-.52.508-.52 1.24s.533 1.438.607 1.537c.074.099 1.049 1.602 2.541 2.247 1.492.645 1.492.43 1.765.405.273-.025.88-.359 1.004-.706.124-.347.124-.645.087-.706-.038-.061-.137-.099-.286-.174z"></path>
+</svg>
+</a>
+<footer class="bg-black text-white pt-12 pb-24 md:pb-12 border-t border-primary/20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row justify-between items-center">
+<div class="mb-6 md:mb-0 text-center md:text-left">
+<span class="font-display text-2xl font-bold tracking-widest">INEDITA</span>
+<p class="text-xs text-gray-400 mt-2">© 2026 Inédita Peluquería. Todos los derechos reservados.</p>
+</div>
+<div class="flex space-x-6">
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="sr-only">Instagram</span>
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path></svg>
+</a>
+<a class="text-gray-400 hover:text-primary transition-colors" href="#"><span class="sr-only">Facebook</span>
+<svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path></svg>
+</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
